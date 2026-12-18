@@ -1,5 +1,7 @@
 # Churn ML Data Pipeline
 
+> **Companion experiment:** This repo explores the daily ETL / data-quality-gate side of churn modelling. The flagship churn project is [customer-churn-prediction](https://github.com/surya-teja-99/customer-churn-prediction) — start there for the full analysis and models.
+
 A simple daily ETL pipeline for a churn prediction model. Each day a new
 CSV of user activity arrives, and the pipeline:
 
